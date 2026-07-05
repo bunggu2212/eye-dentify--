@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# 캡처 이미지(용량 큼) — 샘플 몇 장만 올릴 거면 이 줄 지우기
+image/
